@@ -1,0 +1,15 @@
+[project]
+name = "duty-photo-sorter"
+version = "0.1.0"
+description = "勤務照片快速分類器"
+requires-python = ">=3.12"
+dependencies = [
+    "PySide6>=6.7",
+    "Pillow>=10.4",
+    "openpyxl>=3.1",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+

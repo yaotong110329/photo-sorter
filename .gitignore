@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+photo_sorter.db
+logs/*.log
+build/
+dist/
+release/
+*.spec
+*.xlsx
+*.csv
+
